@@ -1,0 +1,149 @@
+body {
+  background: radial-gradient(circle at top left, #f1fffb 0%, #e8fff6 45%, #f7fffc 100%);
+}
+
+.page-wrap {
+  min-height: 100vh;
+}
+
+.app-header {
+  border-bottom: 1px solid #bfe9dc;
+  background: linear-gradient(90deg, #ffffff 0%, #f0fffa 100%);
+}
+
+.navbar-brand {
+  color: #0f766e;
+  font-weight: 700;
+}
+
+.sidebar {
+  position: sticky;
+  top: 1rem;
+}
+
+.section-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #0f766e;
+  margin-bottom: 0.5rem;
+  letter-spacing: 0.03em;
+}
+
+.chat-container {
+  height: 55vh;
+  overflow-y: auto;
+  background: linear-gradient(180deg, #ffffff 0%, #f3fffb 100%);
+  border: 1px solid #bfe9dc;
+  padding: 16px;
+  border-radius: 6px;
+  box-shadow: 0 6px 18px rgba(76, 110, 245, 0.08);
+}
+
+.message {
+  margin-bottom: 12px;
+  background: #ffffff;
+  border: 1px solid #cfeee6;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+.message .meta {
+  font-size: 0.8rem;
+  color: #6b9a93;
+}
+
+.message.system {
+  font-style: italic;
+  color: #4b6b67;
+  background: #e8fff6;
+  border-color: #bfe9dc;
+}
+
+.typing-indicator {
+  font-size: 0.85rem;
+  color: #0f766e;
+}
+
+.pill {
+  display: inline-block;
+  background: #d7fff0;
+  color: #0f766e;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+}
+
+.member-card {
+  max-height: 55vh;
+  overflow-y: auto;
+}
+
+.card {
+  border: 1px solid #bfe9dc;
+  box-shadow: 0 6px 18px rgba(76, 110, 245, 0.06);
+  background: #ffffff;
+}
+
+.sidebar .card {
+  background: linear-gradient(180deg, #f0fffa 0%, #ffffff 100%);
+}
+
+.list-group-item {
+  border-color: #cfeee6;
+}
+
+#roomList .list-group-item,
+#memberList .list-group-item {
+  background: linear-gradient(90deg, #e6fffa 0%, #f7fffc 100%);
+}
+
+#roomList .list-group-item:hover {
+  background: linear-gradient(90deg, #d3fff3 0%, #effff9 100%);
+}
+
+.card-body {
+  background: linear-gradient(180deg, #f5fffb 0%, #ffffff 100%);
+}
+
+.chat-container {
+  border: 1px solid #d4ddff;
+}
+
+.message {
+  background: linear-gradient(180deg, #ffffff 0%, #eafff7 100%);
+  border-color: #bfe9dc;
+}
+
+.message strong {
+  color: #0f766e;
+}
+
+.form-control {
+  border-color: #bfe9dc;
+}
+
+.btn-primary {
+  background-color: #0f766e;
+  border-color: #0f766e;
+}
+
+.btn-primary:hover {
+  background-color: #0b5f59;
+  border-color: #0b5f59;
+}
+
+.btn-outline-primary {
+  color: #0f766e;
+  border-color: #0f766e;
+}
+
+.btn-outline-primary:hover {
+  background-color: #0f766e;
+  border-color: #0f766e;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #e6fffa;
+  border-color: #bfe9dc;
+}
